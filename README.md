@@ -13,9 +13,13 @@ PianoVision 面向音乐视频创作者。五线谱和简谱跟着琴声滚动�
 
 安装请选 **PianoVision.zip**。GitHub 绿色「Code」按钮下的「Download ZIP」和 [v1.0.0 发行页](https://github.com/majiayuan0925-collab/PianoVision-Skill/releases/tag/v1.0.0)中的「Source code」只包含仓库文件。
 
-![PianoVision 湖光夜色演奏演示，五线谱和简谱同步滚动，暖金与淡紫分别标出左右手落键](./PianoVision-demo.webp)
+## 有声演示
 
-*默认样式「湖光夜色」的 5.5 秒无声演示。导出的 MP4 带有立体声钢琴音轨。*
+**《双手换拍练习》** · 默认样式「湖光夜色」 · 17 秒 · 1080p 60 帧 · 立体声
+
+点击播放。如果没有听到琴声，请点击播放器右下角的喇叭图标取消静音。
+
+https://github.com/user-attachments/assets/1363be4f-9765-49aa-bedb-216a6a98ed14
 
 ## 从乐谱到成片
 
